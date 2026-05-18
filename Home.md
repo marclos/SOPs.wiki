@@ -1,5 +1,3 @@
-# === PAGE: Home ============================================================
-
 # EA Program SOPs -- Wiki
 
 Welcome to the internal wiki for the [EA Program SOP repository](https://github.com/marclos/SOPs).
